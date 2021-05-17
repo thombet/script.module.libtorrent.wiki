@@ -1,4 +1,4 @@
-If you want to build an old version of the libtorrent python bindings suitable for this add-on you will find useful information on this page.
+If you want to build an old version of the libtorrent python bindings suitable for this add-on (i.e. using python 2.x) you will find useful information on this page.
 
 # Build scripts
 
@@ -50,7 +50,7 @@ make
   ```
 </details>
 
-Note: on slow devices (like Raspberry PI) you may need to increase the swap space otherwise you may get a `fatal error` without additional information. To create a swap file, follow [this](https://askubuntu.com/a/796997).
+⚠️ Note: on slow devices (like Raspberry PI) you may need to increase the swap space otherwise you may get a `fatal error` while building without additional information. To create a swap file, follow [this](https://askubuntu.com/a/796997).
 
 <details>
   <summary>MacOS</summary>
@@ -84,3 +84,14 @@ git submodule update --init --recursive
 make -j9
   ```
 </details>
+
+⚠️ If you compile a different version of libtorrent there may be additional dependencies with boost so you may have to add more switched in the `b2` command (`--with-xxxx`)
+
+# Debugging and post-processing
+
+The compiled library is usually quite big so you may use the `strip` command to remove the symbols and decrease (drastically) its size.
+
+Moreover you may get more information about an already compiled library with the following commands:
+* `ldd` ➡️ Linux command which lists the dependencies of an object (very useful to know if a library was built with OpenSSL for intance)
+* `objdump` ➡️ Linux command which prints many information about an object
+* `otool` ➡️ MacOS equivalent to `ldd`
