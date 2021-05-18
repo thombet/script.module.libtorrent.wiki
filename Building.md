@@ -7,7 +7,7 @@ First of all you will find very comprehensive and useful information here: http:
 Here are some scripts that were used to compile the version 1.1.11:
 
 <details>
-  <summary>Linux ARMv7</summary>
+  <summary>Linux ARM</summary>
   
   ```shell
 #!/bin/bash
