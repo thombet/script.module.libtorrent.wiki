@@ -85,7 +85,7 @@ make -j9
   ```
 </details>
 
-⚠️ If you compile a different version of libtorrent there may be additional dependencies with boost so you may have to add more switched in the `b2` command (`--with-xxxx`)
+⚠️ If you compile a different version of libtorrent there may be additional boost libraries that are required so you may have to add more switches in the `b2` command (`--with-xxxx`)
 
 # Debugging and post-processing
 
