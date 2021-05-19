@@ -10,8 +10,8 @@ Only a few versions of libtorrent existing in this repository were tested recent
 OS|libtorrent version|Status|Comments
 :--:|:--:|:--:|:--:
 MacOS (darwin)|1.1.11|✅|Tested successfully on MacOS 10.11.6 but may not work on more recent versions.
-Linux armv7|1.1.11|✅|Tested successfully on OSMC 2020.11-1. Feedback expected for LibreELEC
-Linux armv6|1.1.11|❔|Test in progress on LibreELEC 9.2.6
+Linux armv7|1.1.11|✅|Tested successfully on OSMC 2020.11-1
+Linux armv6|1.1.11|✅|Tested successfully on LibreELEC 9.2.6
 
 If you use this add-on on a system which is not listed in the previous table, please share feedback on whether it is working (for instance by opening an issue).
 
